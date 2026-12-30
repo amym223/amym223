@@ -27,6 +27,9 @@ My interests include data analysis, business intelligence, database design, and 
 Data & Analytics
 Excel · Power BI · DAX
 
+Data Science
+Google Colab • VS Studio 
+
 Programming
 Python · Pandas
 
@@ -71,6 +74,13 @@ A structured data management system for organising vehicle sales and business re
 An interactive dashboard exploring sales performance, profitability, product trends, and business insights.
 
 `Power BI` `DAX` `Data Visualisation`
+
+---
+
+### Smart Logistics Data Science Project: 
+Cleaned and audited the Smart Logistics Dataset—handling timestamp/categorical normalization, coordinate anomalies, delay-pattern EDA (traffic, temporal, geographic) and target leakage checks with full code and documentation on GitHub.
+
+`GoogleColab` `Git` `Github` `PredictiveModeling` `DataScience`
 
 ---
 
